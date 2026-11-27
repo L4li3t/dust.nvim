@@ -15,7 +15,8 @@ colors, lualine, bufferline, and plugin highlights. One install exposes all five
 
 ## Previews
 
-Preview renders use each theme's palette and highlight mapping.
+Code-only previews, painted from the exact highlight groups each theme resolves in
+Neovim (Lua, Python, JavaScript, HTML, and Markdown). No editor chrome.
 
 | dust | dark_magic |
 |---|---|
