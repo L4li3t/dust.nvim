@@ -6,6 +6,8 @@ A Neovim port of **rest2** from
 Black canvas, blood-red types, periwinkle functions, pink constants, and tinted string
 and keyword backgrounds. Part of the [dust.nvim collection](../..).
 
+![rest2 preview](../../assets/previews/rest2.png)
+
 ## Credit
 
 Original Helix theme and palette by **dustmite** ([@lostnthought](https://github.com/lostnthought)).

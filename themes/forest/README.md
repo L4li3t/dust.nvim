@@ -6,6 +6,8 @@ A Neovim port of **forest** from
 Mossy dark canvas, sage keywords, steel-blue functions, clay strings, and a brass
 operator. Part of the [dust.nvim collection](../..).
 
+![forest preview](../../assets/previews/forest.png)
+
 ## Credit
 
 Original Helix theme and palette by **dustmite** ([@lostnthought](https://github.com/lostnthought)).

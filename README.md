@@ -13,6 +13,18 @@ colors, lualine, bufferline, and plugin highlights. One install exposes all five
 > [L4li3t](https://github.com/L4li3t); the MIT license covers the port's Lua code and
 > documentation only. See [CREDITS.md](CREDITS.md).
 
+## Previews
+
+Preview renders use each theme's palette and highlight mapping.
+
+| dust | dark_magic |
+|---|---|
+| [![dust preview](assets/previews/dust.png)](themes/dust) | [![dark_magic preview](assets/previews/dark_magic.png)](themes/dark_magic) |
+| **forest** | **rest2** |
+| [![forest preview](assets/previews/forest.png)](themes/forest) | [![rest2 preview](assets/previews/rest2.png)](themes/rest2) |
+| **utena** | |
+| [![utena preview](assets/previews/utena.png)](themes/utena) | |
+
 ## Themes
 
 | Colorscheme | Directory | Canvas | Character |
@@ -149,6 +161,7 @@ and rainbow-delimiters. Terminal colors come from the upstream palettes.
 
 ```text
 dust.nvim/
+├── assets/previews/                 rendered theme previews
 ├── plugin/dust.lua                  adds themes/* to runtimepath
 ├── themes/
 │   ├── dust/

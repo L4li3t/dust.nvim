@@ -6,6 +6,8 @@ A Neovim port of **dark_magic** from
 Near-black indigo canvas, lavender keywords, cyan functions, mint variables, and a peach
 operator. Part of the [dust.nvim collection](../..).
 
+![dark_magic preview](../../assets/previews/dark_magic.png)
+
 ## Credit
 
 Original Helix theme and palette by **dustmite** ([@lostnthought](https://github.com/lostnthought)).

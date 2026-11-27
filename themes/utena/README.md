@@ -6,6 +6,8 @@ A Neovim port of **utena** from
 Charcoal canvas, steel-green keywords, blue functions, oxblood strings, pink accents,
 and a gold operator. Part of the [dust.nvim collection](../..).
 
+![utena preview](../../assets/previews/utena.png)
+
 ## Credit
 
 Original Helix theme and palette by **dustmite** ([@lostnthought](https://github.com/lostnthought)).

@@ -6,6 +6,8 @@ A Neovim port of **dust**, the flagship Helix theme from
 Plum-black canvas, orchid strings, powder-blue functions, indigo selection, and a
 warm terminal palette. Part of the [dust.nvim collection](../..).
 
+![dust preview](../../assets/previews/dust.png)
+
 ## Credit
 
 Original Helix theme and palette by **dustmite** ([@lostnthought](https://github.com/lostnthought)).
